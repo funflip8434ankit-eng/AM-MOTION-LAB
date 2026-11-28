@@ -150,6 +150,42 @@
     });
   }
 
+  /* Keep the course list inside Learn; support pointer, touch and keyboard. */
+  (function initLearnMenu() {
+    const root = document.getElementById("learnNav");
+    const trigger = root && root.querySelector(".learn-nav__trigger");
+    if (!root || !trigger) return;
+    function close() {
+      root.classList.remove("is-open");
+      trigger.setAttribute("aria-expanded", "false");
+    }
+    trigger.addEventListener("click", function () {
+      root.classList.add("is-open");
+      trigger.setAttribute("aria-expanded", "true");
+    });
+    root.addEventListener("pointerenter", function () {
+      if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+        root.classList.add("is-open");
+        trigger.setAttribute("aria-expanded", "true");
+      }
+    });
+    root.addEventListener("pointerleave", function () {
+      if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) close();
+    });
+    document.addEventListener("click", function (event) {
+      if (!root.contains(event.target)) close();
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && trigger.getAttribute("aria-expanded") === "true") {
+        close();
+        trigger.focus();
+      }
+    });
+    root.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", close);
+    });
+  })();
+
   /* Desktop-only, pointer-driven depth. Touch devices keep the light static composition. */
   (function initHeroDepth() {
     const visual = document.querySelector(".hero__visual");

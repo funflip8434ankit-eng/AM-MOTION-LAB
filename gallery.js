@@ -1,0 +1,6 @@
+(function(){
+  const programs=["apart.png","brand.png","capture.jpeg","computer.png","design.jpeg","forest man.png","future hime.png","graphic design.png","home dream.jpeg","instagram.jpeg","Luxury_Diamond_Ring_Design_By_Ankit.png","moon.jpeg","paris.jpeg","porsche.jpeg","portfolio.png","reels.jpeg","rose adobe.png","shoe.jpeg","skinific.jpeg","study day.png","the bad guys.jpg","tipografia.jpeg","visual.jpeg","watch.png","zebra.jpeg"];
+  const encode=(s)=>s.split('/').map(encodeURIComponent).join('/');
+  function fillProgramGallery(){const root=document.getElementById('programGallery');if(!root)return;const repeated=programs.concat(programs);root.innerHTML=repeated.map((name,i)=>'<figure class="gallery-card gallery-card--'+(i%programs.length%5)+'"><img src="'+encode('our_programs_img/'+name)+'" alt="Creative project '+(i%programs.length+1)+'" loading="lazy"></figure>').join('');root.querySelectorAll('img').forEach((img,i)=>{const size=[245,282,330,260,220][i%programs.length%5];const resize=()=>{if(!img.naturalWidth||!img.naturalHeight)return;const ratio=img.naturalWidth/img.naturalHeight;const h=Math.min(size,260/ratio);const card=img.closest('.gallery-card');card.style.height=Math.round(h)+'px';card.style.width=Math.round(h*ratio)+'px';};img.addEventListener('load',resize,{once:true});if(img.complete)resize();});}
+  fillProgramGallery();
+})();

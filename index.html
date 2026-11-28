@@ -34,16 +34,7 @@
       <img src="image_web/icon_logo.png" alt="AM Motion Lab" class="nav__logo-icon">
     </a>
 
-    <nav class="nav__links" aria-label="Primary">
-      <a href="index.html" aria-current="page">Home</a>
-      <a href="learn.html">Learn</a>
-      <a href="courses.html">Courses</a>
-      <a href="student/certificate-center.html">Certificates</a>
-      <a href="projects.html">Projects</a>
-      <a href="about.html">About</a>
-      <a href="faq.html">FAQ</a>
-      <a href="contact.html">Contact</a>
-    </nav>
+    <nav class="nav__links" aria-label="Primary"><a href="index.html" aria-current="page">Home</a><div class="learn-nav" id="learnNav"><button class="learn-nav__trigger" type="button" aria-expanded="false" aria-controls="learnMenu">Learn <span aria-hidden="true">&#8964;</span></button><div class="learn-menu" id="learnMenu" aria-label="Learn courses"><a href="learn.html">My Learning</a><a href="courses.html#3d-animation">3D Animation</a><a href="courses.html#2d-animation">2D Animation</a><a href="courses.html">Visual Effects (VFX)</a><a href="courses.html">Game Art Design</a><a href="courses.html#graphic-designing">Graphic Design</a><a href="courses.html">UI &amp; UX</a><a href="courses.html">Web Design</a><a href="courses.html#motion-graphics">Motion Graphics</a><a href="courses.html">Interior Design</a><a href="courses.html">Fashion Design</a><a href="courses.html">Digital Marketing</a><a href="courses.html">Digital Photography</a><a href="courses.html#3d-animation">Maya</a><a href="courses.html">Unreal Engine</a><a href="courses.html#video-editing">Digital Audio Video Editing</a><a href="courses.html">Industry Ready</a></div></div><a href="student/certificate-center.html" >Certificates</a><a href="projects.html" >Projects</a><a href="about.html" >About</a><a href="faq.html" >FAQ</a><a href="contact.html" >Contact</a></nav>
 
     <a href="contact.html" class="btn btn--primary nav__cta">Start Learning</a>
 
@@ -52,17 +43,7 @@
     </button>
   </div>
 
-  <div class="mobile-menu" id="mobileMenu">
-    <a href="index.html" aria-current="page">Home</a>
-    <a href="learn.html">Learn</a>
-    <a href="courses.html">Courses</a>
-    <a href="student/certificate-center.html">Certificates</a>
-    <a href="projects.html">Projects</a>
-    <a href="about.html">About</a>
-    <a href="faq.html">FAQ</a>
-    <a href="contact.html">Contact</a>
-    <a href="contact.html" class="btn btn--primary">Start Learning</a>
-  </div>
+  <div class="mobile-menu" id="mobileMenu"><a href="index.html" aria-current="page">Home</a><details class="mobile-learn"><summary>Learn</summary><a href="learn.html">My Learning</a><a href="courses.html#3d-animation">3D Animation</a><a href="courses.html#2d-animation">2D Animation</a><a href="courses.html">Visual Effects (VFX)</a><a href="courses.html">Game Art Design</a><a href="courses.html#graphic-designing">Graphic Design</a><a href="courses.html">UI &amp; UX</a><a href="courses.html">Web Design</a><a href="courses.html#motion-graphics">Motion Graphics</a><a href="courses.html">Interior Design</a><a href="courses.html">Fashion Design</a><a href="courses.html">Digital Marketing</a><a href="courses.html">Digital Photography</a><a href="courses.html#3d-animation">Maya</a><a href="courses.html">Unreal Engine</a><a href="courses.html#video-editing">Digital Audio Video Editing</a><a href="courses.html">Industry Ready</a></details><a href="student/certificate-center.html" >Certificates</a><a href="projects.html" >Projects</a><a href="about.html" >About</a><a href="faq.html" >FAQ</a><a href="contact.html" >Contact</a><a href="contact.html" class="btn btn--primary">Start Learning</a></div>
 </header>
 
 <main>
@@ -104,16 +85,17 @@
         <div class="hero__visual-orbit hero__visual-orbit--two" aria-hidden="true"></div>
         <span class="hero__shape hero__shape--orb" aria-hidden="true"></span>
         <span class="hero__shape hero__shape--diamond" aria-hidden="true"></span>
-        <figure class="hero__visual-back" aria-hidden="true"><img src="design/video%20editing.png" alt=""><span>VIDEO EDITING</span></figure>
-        <figure class="hero__course-mockup hero__course-mockup--graphic" aria-hidden="true"><img src="design/graphic%20design.png" alt=""><span>GRAPHIC DESIGN</span></figure>
-        <figure class="hero__course-mockup hero__course-mockup--animation" aria-hidden="true"><img src="design/2d%20animation.png" alt=""><span>2D &amp; 3D ANIMATION</span></figure>
+        <a href="courses.html#video-editing" class="hero__visual-back" aria-label="Explore Video Editing: cuts, sound and colour"><img src="design/video%20editing.png" alt=""><span><strong>Video Editing</strong><small>Cuts &middot; Sound &middot; Colour</small></span></a>
+        <a href="courses.html#graphic-designing" class="hero__course-mockup hero__course-mockup--graphic" aria-label="Explore Graphic Designing: type, layout and visual identity"><img src="design/graphic%20design.png" alt=""><span><strong>Graphic Designing</strong><small>Type &middot; Layout &middot; Identity</small></span></a>
+        <a href="courses.html#2d-animation" class="hero__course-mockup hero__course-mockup--animation" aria-label="Explore 2D Animation: poses, timing and character motion"><img src="design/2d%20animation.png" alt=""><span><strong>2D Animation</strong><small>Poses &middot; Timing &middot; Motion</small></span></a>
+        <a href="courses.html#3d-animation" class="hero__course-mockup hero__course-mockup--three-d" aria-label="Explore 3D Animation: form, light and movement"><img src="design/3d%20animetion.png" alt=""><span><strong>3D Animation</strong><small>Form &middot; Light &middot; Movement</small></span></a>
         <figure class="hero__visual-main">
           <img src="design/motion%20graphic.png" alt="A motion graphics creator working on a digital animation project">
           <div class="hero__visual-shade"></div>
           <figcaption class="hero__visual-caption">
             <span class="hero__visual-kicker"><i></i> Learn by making</span>
             <strong>Ideas in<br>motion.</strong>
-          <span class="hero__visual-tags">MOTION GRAPHICS</span>
+            <span class="hero__visual-tags">MOTION GRAPHICS <b>&middot;</b> TYPE <b>&middot;</b> KEYFRAMES</span>
           </figcaption>
         </figure>
         <div class="hero__visual-note"><span class="hero__visual-note-icon">&#10022;</span><span><strong>Make something real</strong><small>Build skills through projects</small></span></div>
@@ -125,48 +107,70 @@
   <div class="scroll-cue" aria-hidden="true"><span></span></div>
 </section>
 
-<!-- ================= BRAND STATEMENT ================= -->
+<section class="work-gallery-section" aria-labelledby="program-gallery-title">
+  <div class="section-head" data-reveal>
+    <p class="eyebrow">Discover our programs</p>
+    <h2 id="program-gallery-title">Discover <span class="gallery-title-accent">Our Programs</span></h2>
+    <p class="section-head__sub">Explore creative directions through work made with imagination, craft and motion.</p>
+  </div>
+  <div class="work-marquee" data-gallery="programs" aria-label="Creative program work gallery"><div class="work-marquee__track" id="programGallery"></div></div>
+</section>
+
+<section class="course-artwork course-artwork--2d" aria-label="2D Animation">
+  <img src="image_web/2d%20Anime%20cousre.png" alt="2D animation character against a purple background" width="1864" height="844" loading="lazy">
+  <div class="course-artwork__copy"><div class="course-artwork__copy-inner" data-reveal>
+    <h2>BRING YOUR IDEAS TO LIFE</h2>
+    <p>Learn the art of 2D animation and turn your imagination into moving visuals. Explore character design, expressions, body movements, timing and storytelling through animation.</p>
+    <h3>WHAT YOU'LL LEARN</h3>
+    <ul><li>Character Design</li><li>Animation Principles</li><li>Walk Cycles &amp; Body Movement</li><li>Facial Expressions &amp; Lip Sync</li><li>Animation Storytelling</li></ul>
+  </div></div>
+</section>
+
+<section class="course-artwork course-artwork--3d" aria-label="3D Animation">
+  <img src="image_web/3d%20course%202.png" alt="3D character standing before a crescent moon" width="1805" height="817" loading="lazy">
+  <div class="course-artwork__copy"><div class="course-artwork__copy-inner" data-reveal>
+    <h2>CREATE IN A 3D WORLD</h2>
+    <p>Discover the world of 3D animation. Learn to create 3D characters, build scenes, understand movement and bring digital objects to life through animation.</p>
+    <h3>WHAT YOU'LL LEARN</h3>
+    <ul><li>3D Modeling Basics</li><li>Character Modeling</li><li>Texturing &amp; Materials</li><li>Lighting &amp; Rendering</li><li>3D Character Animation</li></ul>
+  </div></div>
+</section>
+
+<section class="course-artwork course-artwork--graphic" aria-label="Graphic Designing">
+  <img src="image_web/graphic%20design%20cousre.png" alt="Illustrated owl and graphic design artwork" width="1805" height="817" loading="lazy">
+  <div class="course-artwork__copy"><div class="course-artwork__copy-inner" data-reveal>
+    <h2>DESIGN BEYOND IMAGINATION</h2>
+    <p>Develop your creativity through graphic designing. Learn to communicate ideas visually using typography, colors, layouts and professional design techniques.</p>
+    <h3>WHAT YOU'LL LEARN</h3>
+    <ul><li>Adobe Photoshop</li><li>Adobe Illustrator</li><li>Typography</li><li>Color Theory</li><li>Branding &amp; Poster Design</li></ul>
+  </div></div>
+</section>
+
+<section class="course-artwork course-artwork--video" aria-label="Video Editing">
+  <img src="image_web/video%20editing%20course.png" alt="Video editing workstation with editing software and creator" width="1805" height="817" loading="lazy">
+  <div class="course-artwork__copy"><div class="course-artwork__copy-inner" data-reveal>
+    <h2>TURN FOOTAGE INTO STORIES</h2>
+    <p>Transform raw footage into engaging videos. Learn professional editing techniques, storytelling, transitions, sound design and visual effects.</p>
+    <h3>WHAT YOU'LL LEARN</h3>
+    <ul><li>Video Editing Fundamentals</li><li>Adobe Premiere Pro</li><li>After Effects Basics</li><li>Transitions &amp; Effects</li><li>Sound Design &amp; Color Grading</li></ul>
+  </div></div>
+</section>
+
+<section class="course-artwork course-artwork--motion" aria-label="Motion Graphics">
+  <img src="image_web/motion%20graphic%20course.png" alt="Illustration of a creative team working with motion graphics" width="1805" height="817" loading="lazy">
+  <div class="course-artwork__copy"><div class="course-artwork__copy-inner" data-reveal>
+    <h2>MAKE GRAPHICS MOVE</h2>
+    <p>Explore the creative world of motion graphics. Combine graphic design, animation and visual effects to create engaging animated visuals.</p>
+    <h3>WHAT YOU'LL LEARN</h3>
+    <ul><li>Motion Design Principles</li><li>Text Animation</li><li>Shape Animation</li><li>Logo Animation</li><li>Visual Effects &amp; Compositing</li></ul>
+  </div></div>
+</section>
+
 <section class="statement">
   <div class="statement__inner" data-reveal>
     <h2 class="statement__lead">Creative skills are not just about learning software. <br>They are about learning how to create.</h2>
     <p class="statement__body">AM Motion Lab focuses on practical learning, creative thinking and project-based experience — so students can move beyond tutorials and start creating work they can actually show.</p>
   </div>
-</section>
-
-<section class="home-tracks" aria-labelledby="home-tracks-title">
-  <div class="section-head" data-reveal>
-    <p class="eyebrow">Find your creative lane</p>
-    <h2 id="home-tracks-title">Make your next idea your best work.</h2>
-    <p class="section-head__sub">Explore hands-on learning across the creative tools and disciplines you care about.</p>
-  </div>
-  <div class="home-tracks__grid" data-reveal>
-    <a class="home-track home-track--video" href="courses.html#courses">
-      <img src="design/video%20editing.png" alt="" loading="lazy">
-      <span class="home-track__shade"></span><span class="home-track__number">01 / EDIT</span>
-      <span class="home-track__title">Video editing</span><span class="home-track__arrow" aria-hidden="true">&#8599;</span>
-    </a>
-    <a class="home-track home-track--motion" href="courses.html#courses">
-      <img src="design/motion%20graphic.png" alt="" loading="lazy">
-      <span class="home-track__shade"></span><span class="home-track__number">02 / MOTION</span>
-      <span class="home-track__title">Motion graphics</span><span class="home-track__arrow" aria-hidden="true">&#8599;</span>
-    </a>
-    <a class="home-track home-track--graphic" href="courses.html#courses">
-      <img src="design/graphic%20design.png" alt="" loading="lazy">
-      <span class="home-track__shade"></span><span class="home-track__number">03 / DESIGN</span>
-      <span class="home-track__title">Graphic design</span><span class="home-track__arrow" aria-hidden="true">&#8599;</span>
-    </a>
-    <a class="home-track home-track--animation" href="courses.html#courses">
-      <img src="design/2d%20animation.png" alt="" loading="lazy">
-      <span class="home-track__shade"></span><span class="home-track__number">04 / FRAME BY FRAME</span>
-      <span class="home-track__title">2D animation</span><span class="home-track__arrow" aria-hidden="true">&#8599;</span>
-    </a>
-    <a class="home-track home-track--three-d" href="courses.html#courses">
-      <img src="design/3d%20animetion.png" alt="" loading="lazy">
-      <span class="home-track__shade"></span><span class="home-track__number">05 / 3D WORLD</span>
-      <span class="home-track__title">3D animation</span><span class="home-track__arrow" aria-hidden="true">&#8599;</span>
-    </a>
-  </div>
-  <div class="home-tracks__foot"><span>Pick a skill. Build a portfolio. Find your momentum.</span><a href="courses.html#courses">Explore all courses <span aria-hidden="true">&#8594;</span></a></div>
 </section>
 
 </main>
@@ -294,6 +298,7 @@
 
 <script src="student_assets/student.js"></script>
 <script src="script.js"></script>
+<script src="gallery.js"></script>
 <script src="student_assets/study-chat.js"></script>
 </body>
 </html>
