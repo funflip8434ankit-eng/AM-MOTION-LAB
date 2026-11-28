@@ -1758,6 +1758,16 @@ section{
    ========================================================= */
 section.page-first{ padding-top: 150px; }
 @media (max-width: 760px){ section.page-first{ padding-top: 120px; } }
+/* Keep the course listing visible near the top below the fixed navigation. */
+.courses.page-first{ padding-top: 76px; }
+.courses.page-first .section-head{ margin-bottom: 36px; }
+/* The course catalogue should never depend on scroll-reveal timing to appear. */
+.courses.page-first [data-reveal],
+.courses.page-first [data-reveal].is-visible{ opacity: 1; transform: none; transition: none; }
+@media (max-width: 760px){
+  .courses.page-first{ padding-top: 62px; }
+  .courses.page-first .section-head{ margin-bottom: 28px; }
+}
 .nav__links a[aria-current="page"]{ color: var(--off-white); }
 .nav__links a[aria-current="page"]::after{
   content: "";
