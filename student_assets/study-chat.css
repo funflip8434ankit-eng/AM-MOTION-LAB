@@ -1,7 +1,7 @@
 .study-chat{position:fixed;z-index:99999;right:22px;bottom:22px;display:flex;flex-direction:column;align-items:flex-end;font-family:'Poppins',system-ui,sans-serif}
 .study-chat__actions{display:flex;align-items:center;gap:10px}
-.study-chat__whatsapp{display:inline-flex;min-height:48px;align-items:center;justify-content:center;gap:8px;padding:0 17px;border:1px solid rgba(255,255,255,.22);border-radius:999px;background:#168b4a;box-shadow:0 12px 32px rgba(22,139,74,.27);color:#fff;font-size:.86rem;font-weight:700;white-space:nowrap;transition:background .2s,transform .2s}
-.study-chat__whatsapp:hover{background:#11753e;transform:translateY(-2px)}
+.study-chat__whatsapp{display:inline-flex;min-height:48px;align-items:center;justify-content:center;gap:8px;padding:0 17px;border:1px solid rgba(255,255,255,.32);border-radius:999px;background:linear-gradient(135deg,#31e981 0%,#16c765 48%,#0da85d 100%);box-shadow:0 0 0 3px rgba(37,211,102,.12),0 12px 34px rgba(20,200,100,.42),inset 0 1px 0 rgba(255,255,255,.24);color:#fff;font-size:.86rem;font-weight:700;white-space:nowrap;text-shadow:0 1px 2px rgba(0,70,35,.3);transition:filter .2s,transform .2s,box-shadow .2s}
+.study-chat__whatsapp:hover{filter:brightness(1.08);transform:translateY(-2px);box-shadow:0 0 0 4px rgba(37,211,102,.15),0 16px 38px rgba(20,200,100,.52),inset 0 1px 0 rgba(255,255,255,.3)}
 .study-chat__whatsapp:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .study-chat__whatsapp svg{width:19px;height:19px;fill:currentColor}
 .study-chat__launcher{display:flex;align-items:center;gap:9px;padding:13px 18px;border:0;border-radius:999px;background:linear-gradient(100deg,#2563eb,#6d28d9);box-shadow:0 12px 32px rgba(37,99,235,.3);color:#fff;font:inherit;font-size:.88rem;font-weight:700;cursor:pointer}

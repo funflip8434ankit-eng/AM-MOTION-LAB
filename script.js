@@ -225,6 +225,24 @@
         visual.style.removeProperty(property);
       });
     });
+
+    const heroTitle = document.querySelector("#home .hero__title");
+    if (heroTitle) {
+      heroTitle.addEventListener("pointermove", function (event) {
+        const bounds = heroTitle.getBoundingClientRect();
+        const x = Math.max(-1, Math.min(1, ((event.clientX - bounds.left) / bounds.width - .5) * 2));
+        const y = Math.max(-1, Math.min(1, ((event.clientY - bounds.top) / bounds.height - .5) * 2));
+        heroTitle.style.setProperty("--title-shift-x", (x * 3).toFixed(1) + "px");
+        heroTitle.style.setProperty("--title-shift-y", (y * 2).toFixed(1) + "px");
+        heroTitle.style.setProperty("--title-aura-x", (x * 5).toFixed(1) + "px");
+        heroTitle.style.setProperty("--title-aura-y", (y * 4).toFixed(1) + "px");
+      }, { passive: true });
+      heroTitle.addEventListener("pointerleave", function () {
+        ["--title-shift-x", "--title-shift-y", "--title-aura-x", "--title-aura-y"].forEach(function (property) {
+          heroTitle.style.removeProperty(property);
+        });
+      });
+    }
   })();
 
   /* Add pointer-following 3D tilt to course cards on desktop, without a rendering library. */
