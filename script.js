@@ -1107,7 +1107,8 @@
       const btn = e.target.closest("[data-buy-course]");
       if (btn) openCheckout(btn.getAttribute("data-buy-course"), btn.getAttribute("data-buy-level"), btn);
     });
-    renderPlans(planCourse);
+    const requestedPlan = new URLSearchParams(window.location.search).get("plan");
+    renderPlans(COURSES[requestedPlan] ? requestedPlan : planCourse);
   }
 
   /* ---------------------------------------------------------
