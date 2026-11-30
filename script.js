@@ -41,6 +41,15 @@
 
   const enquiryForm = document.getElementById("enquiryForm");
   const enquiryStatus = document.getElementById("enquiryStatus");
+  (function preselectContactInterest() {
+    const interest = document.getElementById("interest");
+    const requestedInterest = new URLSearchParams(window.location.search).get("interest");
+    if (!interest || !requestedInterest) return;
+    const matchingOption = Array.from(interest.options).find(function (option) {
+      return option.textContent.trim().toLowerCase() === requestedInterest.trim().toLowerCase();
+    });
+    if (matchingOption) interest.value = matchingOption.value || matchingOption.textContent.trim();
+  })();
 
   const dropzone = document.getElementById("dropzone");
   const fileInput = document.getElementById("fileInput");
@@ -932,9 +941,9 @@
      --------------------------------------------------------- */
   const LEVEL_ORDER = ["basic", "advanced", "professional"];
   const LEVEL_LABEL = {
-    basic: "Basic",
+    basic: "Beginner",
     advanced: "Advanced",
-    professional: "Professional / Job-Oriented",
+    professional: "Pro Advanced",
   };
 
   const SUPPORT = {
@@ -1012,6 +1021,31 @@
   };
 
   const COURSE_ORDER = ["video-editing", "2d-animation", "graphic-designing", "motion-graphics", "3d-animation"];
+  const COURSE_CATALOG = [
+    { id: "video-editing", name: "Video Editing", href: "course-digital-audio-video-editing.html", image: "design/video editing.png", desc: "Shape footage and sound into clear, engaging stories with a practical editing workflow.", skills: ["Timeline editing", "Cutting & pacing", "Sound", "Transitions", "Colour basics"] },
+    { id: "motion-graphics", name: "Motion Graphics", href: "course-motion-graphics.html", image: "design/motion graphic.png", desc: "Bring type, shapes and images together to make visual messages move with purpose.", skills: ["Keyframes", "Typography", "Shape animation", "Compositing", "Timing"] },
+    { id: "2d-animation", name: "2D Animation", href: "course-2d-animation.html", image: "design/2d animation.png", desc: "Give characters and illustrations life with expressive movement, poses and timing.", skills: ["Character design", "Animation principles", "Walk cycles", "Expressions", "Storytelling"] },
+    { id: "graphic-designing", name: "Graphic Designing", href: "course-graphic-design.html", image: "design/graphic design.png", desc: "Communicate ideas through typography, colour, layouts and purposeful visual design.", skills: ["Composition", "Typography", "Colour theory", "Branding", "Posters"] },
+    { id: "3d-animation", name: "3D Animation", href: "course-3d-animation.html", image: "design/3d animation.png", desc: "Create 3D characters, scenes and movement through modeling, materials and lighting.", skills: ["3D modeling", "Characters", "Materials", "Lighting", "Animation"] },
+    { id: "visual-effects", name: "Visual Effects (VFX)", href: "course-visual-effects.html", image: "video_design/vfx.png", desc: "Combine footage and digital elements with compositing, tracking and visual effects.", skills: ["Compositing", "Green screen", "Rotoscoping", "Motion tracking", "Particles"] },
+    { id: "game-art-design", name: "Game Art Design", href: "course-game-art-design.html", image: "classes_image/forest man.png", desc: "Design characters, props and environments that build memorable game worlds.", skills: ["Concept art", "Characters", "Environments", "Props", "Game assets"] },
+    { id: "ui-ux-design", name: "UI & UX Design", href: "course-ui-ux-design.html", image: "classes_image/airpod 2.jpg", desc: "Plan useful digital experiences with user research, wireframes and interface design.", skills: ["User research", "Journey maps", "Wireframes", "Interfaces", "Prototypes"] },
+    { id: "web-design", name: "Web Design", href: "course-web-design.html", image: "video_design/arts.jpg", desc: "Plan and create responsive websites with clear layouts and a consistent visual system.", skills: ["Page layouts", "Responsive design", "Typography", "HTML & CSS", "Interactions"] },
+    { id: "interior-design", name: "Interior Design", href: "course-interior-design.html", image: "our_programs_img/home dream.jpeg", desc: "Develop room concepts by working with space, furniture, materials and presentation.", skills: ["Space planning", "Mood boards", "Materials", "Lighting", "Presentation"] },
+    { id: "fashion-design", name: "Fashion Design", href: "course-fashion-design.html", image: "our_programs_img/design.jpeg", desc: "Turn a creative direction into fashion concepts, sketches and a cohesive collection.", skills: ["Fashion research", "Sketching", "Colour & fabric", "Garment concepts", "Collection"] },
+    { id: "digital-marketing", name: "Digital Marketing", href: "course-digital-marketing.html", image: "our_programs_img/instagram.jpeg", desc: "Plan digital campaigns and content around audiences, channels and measurable goals.", skills: ["Audience research", "Content strategy", "Social media", "SEO", "Analytics"] },
+    { id: "digital-photography", name: "Digital Photography", href: "course-digital-photography.html", image: "our_programs_img/capture.jpeg", desc: "Use camera settings, light and composition to make thoughtful visual stories.", skills: ["Camera settings", "Exposure", "Composition", "Lighting", "Photo editing"] },
+    { id: "maya", name: "Maya", href: "course-maya.html", image: "video_design/maya 3d.png", desc: "Learn a 3D production workflow in Maya, from modeling and materials to animation.", skills: ["Maya interface", "Modeling", "UVs & materials", "Rigging", "Animation"] },
+    { id: "unreal-engine", name: "Unreal Engine", href: "course-unreal-engine.html", image: "classes_image/forest man.png", desc: "Build real-time scenes with environments, materials, lighting and interactive elements.", skills: ["Level setup", "Asset import", "Materials", "Lighting", "Sequencer"] },
+    { id: "industry-ready", name: "Industry Ready", href: "course-industry-ready.html", image: "our_programs_img/portfolio.png", desc: "Strengthen creative project habits, presentation, portfolio selection and feedback skills.", skills: ["Creative briefs", "File workflow", "Feedback", "Portfolio", "Presentation"] },
+    { id: "autocad", name: "AutoCAD", href: "course-autocad.html", image: "our_programs_img/home.png", desc: "Create accurate 2D technical drawings, dimensions, floor plans and organized design sheets.", skills: ["Drawing tools", "Layers", "Dimensions", "2D drafting", "Floor plans"] },
+    { id: "desktop-publishing", name: "DTP — Desktop Publishing", menuName: "DTP", href: "course-desktop-publishing.html", image: "classes_image/graphic design.png", desc: "Combine text, images and typography into print-ready and digital publications.", skills: ["Page layout", "Typography", "Brochures", "Multi-page design", "PDF export"] },
+    { id: "tally-prime", name: "Tally Prime", href: "course-tally-prime.html", image: "our_programs_img/computer.png", desc: "Practice computerized accounting, transaction entries, inventory and business reports.", skills: ["Company setup", "Ledgers", "Vouchers", "Inventory", "Reports"] },
+    { id: "ccc", name: "CCC — Course on Computer Concepts", menuName: "CCC", href: "course-ccc.html", image: "our_programs_img/computer.png", desc: "Build everyday computer, office productivity, internet and digital communication skills.", skills: ["Computer basics", "Documents", "Spreadsheets", "Email", "Online safety"] },
+    { id: "adca", name: "ADCA — Advanced Diploma in Computer Applications", menuName: "ADCA", href: "course-adca.html", image: "our_programs_img/2026.jpeg", desc: "Develop practical skills across office applications, databases, accounting basics and digital documents.", skills: ["Office tools", "Spreadsheets", "Databases", "Accounting basics", "Data management"] },
+    { id: "dca", name: "DCA — Diploma in Computer Applications", menuName: "DCA", href: "course-dca.html", image: "our_programs_img/computer.png", desc: "Learn computer operations, office applications, internet use and basic data management.", skills: ["Computer basics", "Documents", "Spreadsheets", "Presentations", "Email"] },
+    { id: "computer-fundamentals", name: "Computer Fundamentals", href: "course-computer-fundamentals.html", image: "our_programs_img/computer.png", desc: "Understand hardware, software, operating systems, storage and everyday computer operations.", skills: ["Hardware", "Software", "Operating systems", "Files & folders", "Troubleshooting"] },
+  ];
   const AD_ORDER = ["video-editing", "2d-animation", "motion-graphics", "3d-animation", "graphic-designing"];
 
   // Course features differ by level. Wording is drawn from the existing site
@@ -1027,7 +1061,7 @@
     }
     if (levelId === "advanced") {
       return [
-        "Everything in Basic",
+        "Everything in Beginner",
         "Deeper applied practice in " + c.name,
         "Portfolio-focused project work",
       ];
@@ -1086,8 +1120,48 @@
   const plansGrid = byId("plansGrid");
   let planCourse = COURSE_ORDER[0];
 
+  (function populateCourseCatalog() {
+    const grid = document.querySelector(".courses__grid");
+    if (grid) {
+      const present = new Set(Array.from(grid.querySelectorAll(".course-card")).map(function (card) { return card.id; }));
+      COURSE_CATALOG.forEach(function (course) {
+        if (present.has(course.id)) return;
+        const card = document.createElement("article");
+        card.className = "course-card";
+        card.id = course.id;
+        card.innerHTML = '<div class="media-frame media-frame--16-9 course-card__media"><img src="' + esc(course.image) + '" alt="' + esc(course.name) + ' course artwork" loading="lazy"></div>' +
+          '<div class="course-card__body"><h3><a href="' + esc(course.href) + '">' + esc(course.name) + '</a></h3>' +
+          '<p>' + esc(course.desc) + '</p><p class="course-card__label">What you’ll learn</p>' +
+          listHtml(course.skills, "course-card__skills") +
+          '<div class="course-card__actions"><a class="btn btn--text" href="' + esc(course.href) + '">View Details</a>' +
+          '<a href="contact.html?interest=' + encodeURIComponent(course.name) + '" class="btn btn--primary btn--sm">Enquire Now</a></div></div>';
+        grid.appendChild(card);
+      });
+    }
+
+    document.querySelectorAll(".learn-menu, .mobile-learn").forEach(function (menu) {
+      COURSE_CATALOG.forEach(function (course) {
+        const exists = Array.from(menu.querySelectorAll("a[href]")).some(function (link) {
+          return link.getAttribute("href") === course.href;
+        });
+        if (exists) return;
+        const link = document.createElement("a");
+        link.href = course.href;
+        link.textContent = course.menuName || course.name;
+        menu.appendChild(link);
+      });
+    });
+
+    if (plansTabs) {
+      plansTabs.innerHTML = COURSE_CATALOG.map(function (course, index) {
+        return '<button type="button" class="plans__tab' + (index === 0 ? ' is-active' : '') + '" data-plan-course="' + esc(course.id) + '" aria-pressed="' + (index === 0 ? 'true' : 'false') + '">' + esc(course.name) + '</button>';
+      }).join("");
+    }
+  })();
+
   function renderPlans(courseId) {
-    if (!plansGrid || !COURSES[courseId]) return;
+    const catalogCourse = COURSE_CATALOG.find(function (course) { return course.id === courseId; });
+    if (!plansGrid || !catalogCourse) return;
     planCourse = courseId;
 
     if (plansTabs) {
@@ -1100,17 +1174,30 @@
 
     plansGrid.innerHTML = LEVEL_ORDER.map(function (lv) {
       const p = getPlan(courseId, lv);
-      return (
-        '<article class="plan-card plan-card--' + lv + '">' +
+      if (p) {
+        return '<article class="plan-card plan-card--' + lv + '">' +
           '<p class="plan-card__level">' + esc(p.level) + "</p>" +
           '<h3 class="plan-card__course">' + esc(p.course) + "</h3>" +
           '<p class="plan-card__price">' + rupees(p.price) + "</p>" +
           '<p class="plan-card__duration">' + esc(p.duration) + "</p>" +
-          '<button type="button" class="btn btn--primary plan-card__buy" data-buy-course="' + courseId + '" data-buy-level="' + lv + '">Buy Now</button>' +
+          '<button type="button" class="btn btn--primary plan-card__buy" data-buy-course="' + courseId + '" data-buy-level="' + lv + '">Enrol</button>' +
           "<h4>What\u2019s included</h4>" + listHtml(p.features, "plan-card__list") +
           "<h4>Support</h4>" + listHtml(p.support, "plan-card__list") +
-        "</article>"
-      );
+          "</article>";
+      }
+      const stageFeatures = {
+        basic: ["Foundations of " + catalogCourse.name, "Core tools and techniques", "Guided practice project"],
+        advanced: ["Applied " + catalogCourse.name + " workflows", "More complex techniques", "Extended project work"],
+        professional: ["Advanced production techniques", "End-to-end project workflow", "Professional portfolio project"],
+      }[lv];
+      return '<article class="plan-card plan-card--' + lv + ' plan-card--enquiry">' +
+        '<p class="plan-card__level">' + esc(LEVEL_LABEL[lv]) + "</p>" +
+        '<h3 class="plan-card__course">' + esc(catalogCourse.name) + "</h3>" +
+        '<p class="plan-card__price plan-card__price--enquiry">Ask us for fees</p>' +
+        '<p class="plan-card__duration">Course schedule shared on enquiry</p>' +
+        '<a class="btn btn--primary plan-card__buy" href="contact.html?interest=' + encodeURIComponent(catalogCourse.name) + '">Enquire Now</a>' +
+        "<h4>Level outline</h4>" + listHtml(stageFeatures, "plan-card__list") +
+        "</article>";
     }).join("");
   }
 
@@ -1126,7 +1213,7 @@
       if (btn) openCheckout(btn.getAttribute("data-buy-course"), btn.getAttribute("data-buy-level"), btn);
     });
     const requestedPlan = new URLSearchParams(window.location.search).get("plan");
-    renderPlans(COURSES[requestedPlan] ? requestedPlan : planCourse);
+    renderPlans(COURSE_CATALOG.some(function (course) { return course.id === requestedPlan; }) ? requestedPlan : planCourse);
   }
 
   /* ---------------------------------------------------------

@@ -145,6 +145,69 @@
       projects: ["Turn a brief into a project plan.", "Organize and package a finished project.", "Revise a project using feedback.", "Select work for a portfolio.", "Present a project and explain its decisions."],
       careers: ["Creative Assistant", "Junior Designer", "Production Assistant", "Freelance Creative", "Content Production Assistant"],
       image: "our_programs_img/portfolio.png", alt: "Creative portfolio presentation", gallery: ["our_programs_img/brand.png", "our_programs_img/instagram.jpeg"], plan: null
+    },
+    "autocad": {
+      title: "AutoCAD Course", name: "AutoCAD", heading: "TURN TECHNICAL IDEAS INTO PRECISE DESIGNS",
+      intro: "Learn professional computer-aided design techniques and transform ideas into accurate technical drawings. Explore drafting, dimensioning, layouts and 2D drawing workflows used in architecture, engineering and design.",
+      about: "AutoCAD is a computer-aided design application used to create precise technical drawings and design documentation. This course introduces essential drawing, editing and organization workflows for clear 2D designs.",
+      learn: ["Introduction to AutoCAD Interface", "Drawing Tools and Commands", "Basic Geometric Shapes", "Editing and Modification Tools", "Layers and Object Properties", "Dimensions and Annotations", "Text and Hatching", "Blocks and Reusable Elements", "2D Technical Drafting", "Floor Plans and Layouts", "Plotting and Drawing Export"],
+      projects: ["Create a technical 2D drawing.", "Design a basic floor plan.", "Prepare a dimensioned drawing.", "Organize a drawing using layers.", "Create a professional drawing sheet."],
+      careers: ["CAD Drafting Assistant", "Junior CAD Designer", "Architectural Drafting Assistant", "Technical Drawing Assistant"],
+      image: "our_programs_img/home.png", alt: "Architectural home concept for technical drawing practice", gallery: ["our_programs_img/home%20dream.jpeg"], plan: null
+    },
+    "desktop-publishing": {
+      title: "Desktop Publishing Course", name: "DTP — Desktop Publishing", heading: "DESIGN. ORGANIZE. PUBLISH.",
+      intro: "Develop professional page-layout and publishing skills. Combine text, images, typography and graphics to create polished print-ready and digital publications.",
+      about: "Desktop Publishing (DTP) is the process of designing and preparing documents for print and digital distribution. It is used for brochures, magazines, books, flyers, newspapers, invitations and promotional materials.",
+      learn: ["Introduction to Desktop Publishing", "Page Layout and Composition", "Typography and Font Management", "Color Modes and Color Selection", "Image Placement and Editing", "Document Formatting", "Brochure and Flyer Design", "Magazine and Newspaper Layouts", "Multi-page Document Design", "Print-ready File Preparation", "PDF Export and Publishing"],
+      projects: ["Design a professional brochure.", "Create a promotional flyer.", "Prepare a magazine page.", "Design a business document.", "Create a multi-page publication."],
+      careers: ["DTP Operator", "Layout Designer", "Print Production Assistant", "Publication Designer", "Graphic Design Assistant"],
+      image: "classes_image/graphic%20design.png", alt: "Graphic design poster artwork", gallery: ["our_programs_img/graphic%20design.png"], plan: null
+    },
+    "tally-prime": {
+      title: "Tally Prime Course", name: "Tally Prime", heading: "UNDERSTAND ACCOUNTS. MANAGE BUSINESS.",
+      intro: "Learn computerized accounting and business management fundamentals using Tally Prime. Practice recording financial transactions, inventory entries and GST-related transactions, then review business reports.",
+      about: "Tally Prime is business management and accounting software used to maintain accounting records, inventory, taxation-related transactions and financial reports. This course introduces practical accounting workflows and core software features.",
+      learn: ["Introduction to Tally Prime", "Company Creation and Configuration", "Accounting Fundamentals", "Groups and Ledgers", "Voucher Entry", "Sales and Purchase Entries", "Payment and Receipt Entries", "Journal and Contra Vouchers", "Inventory Management", "GST Fundamentals and Entries", "Banking Transactions", "Financial Statements and Reports"],
+      projects: ["Create a sample company.", "Set up accounting ledgers.", "Record sales and purchase transactions.", "Practice payment and receipt entries.", "Generate basic financial reports."],
+      careers: ["Accounts Assistant", "Billing Executive", "Junior Accountant", "Inventory Assistant", "Accounting Operator"],
+      image: "our_programs_img/computer.png", alt: "Computer workstation used for digital office learning", gallery: [], plan: null
+    },
+    "ccc": {
+      title: "CCC Computer Course", name: "CCC — Course on Computer Concepts", heading: "BUILD YOUR DIGITAL CONFIDENCE",
+      intro: "Develop essential computer knowledge and digital skills for everyday professional and personal use. Learn computer operations, office applications and safe access to online services.",
+      about: "CCC (Course on Computer Concepts) introduces learners to fundamental computer operations, digital communication, office productivity and internet use. It focuses on practical computer knowledge for modern digital environments.",
+      learn: ["Introduction to Computers", "Computer Hardware and Software", "Operating System Fundamentals", "File and Folder Management", "Word Processing", "Spreadsheet Fundamentals", "Presentation Software", "Internet and Web Browsing", "Email and Digital Communication", "Online Services and Digital Payments", "Cybersecurity and Safe Internet Practices"],
+      projects: ["Create and format a document.", "Prepare a basic spreadsheet.", "Design a presentation.", "Send and organize emails.", "Practice safe internet browsing."],
+      careers: ["Computer Operator", "Office Assistant", "Data Entry Assistant", "Administrative Support Assistant"],
+      image: "our_programs_img/computer.png", alt: "Computer workstation for digital skills practice", gallery: [], plan: null
+    },
+    "adca": {
+      title: "ADCA Course", name: "ADCA — Advanced Diploma in Computer Applications", heading: "ADVANCE YOUR COMPUTER SKILLS",
+      intro: "Build a broad foundation in computer applications and office technology. Explore productivity tools, digital documentation, databases, accounting applications and practical computer operations.",
+      about: "ADCA (Advanced Diploma in Computer Applications) is a broad computer applications program designed to develop practical digital and office-related skills. Its topics can include computer fundamentals, office productivity, accounting software, internet applications and related technologies based on the institute’s curriculum.",
+      learn: ["Computer Fundamentals", "Operating Systems", "Word Processing", "Spreadsheet Applications", "Presentation Software", "Internet and Email", "Database Fundamentals", "Computerized Accounting Basics", "Tally Prime Fundamentals", "Digital Documentation", "Data Management", "Practical Computer Applications"],
+      projects: ["Prepare professional documents.", "Create spreadsheets and reports.", "Design presentations.", "Practice basic accounting entries.", "Organize and manage digital information."],
+      careers: ["Computer Operator", "Office Assistant", "Data Entry Executive", "Accounts Assistant", "Administrative Support Assistant"],
+      image: "our_programs_img/2026.jpeg", alt: "Digital learning and computer application projects", gallery: ["our_programs_img/computer.png"], plan: null
+    },
+    "dca": {
+      title: "DCA Course", name: "DCA — Diploma in Computer Applications", heading: "START YOUR JOURNEY INTO COMPUTING",
+      intro: "Start with computer fundamentals and develop useful digital skills for everyday work. Learn computer operations, office applications, internet use and basic data management.",
+      about: "DCA (Diploma in Computer Applications) introduces students to computer systems and commonly used software applications. It is designed for learners who want practical computer knowledge and confidence using digital tools.",
+      learn: ["Introduction to Computers", "Hardware and Software Basics", "Operating System Fundamentals", "File and Folder Management", "Word Processing", "Spreadsheet Basics", "Presentation Fundamentals", "Internet and Email", "Basic Database Concepts", "Digital Documentation", "Practical Computer Operations"],
+      projects: ["Create formatted documents.", "Prepare basic spreadsheets.", "Create simple presentations.", "Organize computer files.", "Practice internet and email usage."],
+      careers: ["Computer Operator", "Data Entry Assistant", "Office Assistant", "Junior Computer Applications Assistant"],
+      image: "our_programs_img/computer.png", alt: "Computer workstation for office application practice", gallery: [], plan: null
+    },
+    "computer-fundamentals": {
+      title: "Computer Fundamentals Course", name: "Computer Fundamentals", heading: "UNDERSTAND COMPUTERS FROM THE GROUND UP",
+      intro: "Build computer knowledge from the beginning. Learn what computers are, how their components work and how software, operating systems and digital information fit together.",
+      about: "Computer Fundamentals introduces beginners to essential computing concepts, including hardware, software, operating systems, storage, input and output devices and everyday digital operations.",
+      learn: ["Introduction to Computers", "History and Generations of Computers", "Types of Computers", "Computer Hardware Components", "Input and Output Devices", "CPU and Memory", "Storage Devices", "Software and Applications", "Operating System Basics", "File and Folder Management", "Internet Fundamentals", "Basic Computer Troubleshooting"],
+      projects: ["Identify computer components.", "Understand input and output devices.", "Create and organize folders.", "Install and use basic applications.", "Practice everyday computer operations."],
+      careers: ["Computer Support Trainee", "Computer Operator", "Office Assistant", "Entry-level IT Support Assistant"],
+      image: "our_programs_img/computer.png", alt: "Desktop computer and workstation for learning computer basics", gallery: [], plan: null
     }
   };
 
@@ -153,7 +216,9 @@
     ["Game Art Design", "game-art-design"], ["Graphic Design", "graphic-design"], ["UI & UX", "ui-ux-design"],
     ["Web Design", "web-design"], ["Motion Graphics", "motion-graphics"], ["Interior Design", "interior-design"],
     ["Fashion Design", "fashion-design"], ["Digital Marketing", "digital-marketing"], ["Digital Photography", "digital-photography"],
-    ["Maya", "maya"], ["Unreal Engine", "unreal-engine"], ["Digital Audio Video Editing", "digital-audio-video-editing"], ["Industry Ready", "industry-ready"]
+    ["Maya", "maya"], ["Unreal Engine", "unreal-engine"], ["Digital Audio Video Editing", "digital-audio-video-editing"], ["Industry Ready", "industry-ready"],
+    ["AutoCAD", "autocad"], ["DTP", "desktop-publishing"], ["Tally Prime", "tally-prime"], ["CCC", "ccc"],
+    ["ADCA", "adca"], ["DCA", "dca"], ["Computer Fundamentals", "computer-fundamentals"]
   ];
   const detailUrl = (slug) => "course-" + slug + ".html";
   const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
@@ -185,7 +250,7 @@
 
   const buyLink = course.plan
     ? `<a class="btn btn--primary" href="courses.html?plan=${encodeURIComponent(course.plan)}#plans">View Course Plans</a>`
-    : `<a class="btn btn--primary" href="contact.html">Enquire About This Course</a>`;
+    : `<a class="btn btn--primary" href="contact.html?interest=${encodeURIComponent(course.name)}">Enquire About This Course</a>`;
   const list = (items, className) => items.map((item) => `<li class="${className || ""}">${escapeHtml(item)}</li>`).join("");
   const gallery = course.gallery.map((src, index) => {
     const ext = src.toLowerCase().endsWith(".mp4");
@@ -198,7 +263,7 @@
       <div class="course-detail__hero-copy"><p class="eyebrow">AM Motion Lab &nbsp; / &nbsp; ${escapeHtml(course.name)}</p><h1>${escapeHtml(course.heading)}</h1><p class="course-detail__intro">${escapeHtml(course.intro)}</p><div class="course-detail__actions">${buyLink}<a class="btn btn--ghost" href="courses.html">Explore Courses</a></div></div>
       <figure class="course-detail__hero-image"><img src="${course.image}" alt="${escapeHtml(course.alt)}"><figcaption>${escapeHtml(course.name)}</figcaption></figure>
     </div></section>
-    <section class="course-detail__about"><div class="course-detail__section-inner course-detail__about-grid"><div><p class="eyebrow">Course overview</p><h2>About ${escapeHtml(course.name)}</h2><p>${escapeHtml(course.about)}</p></div><div class="course-detail__gallery">${gallery}</div></div></section>
+    <section class="course-detail__about"><div class="course-detail__section-inner course-detail__about-grid${course.gallery.length ? "" : " course-detail__about-grid--solo"}"><div><p class="eyebrow">Course overview</p><h2>About ${escapeHtml(course.name)}</h2><p>${escapeHtml(course.about)}</p></div>${course.gallery.length ? `<div class="course-detail__gallery${course.gallery.length === 1 ? " course-detail__gallery--single" : ""}">${gallery}</div>` : ""}</div></section>
     <section class="course-detail__curriculum"><div class="course-detail__section-inner"><p class="eyebrow">Build practical skills</p><h2>What You’ll Learn</h2><ul class="course-detail__learn-list">${list(course.learn, "")}</ul></div></section>
     <section class="course-detail__projects"><div class="course-detail__section-inner"><p class="eyebrow">Learn by doing</p><h2>Practical Projects</h2><div class="course-detail__project-grid">${course.projects.map((project, index) => `<article class="course-detail__project"><span>0${index + 1}</span><p>${escapeHtml(project)}</p></article>`).join("")}</div></div></section>
     <section class="course-detail__careers"><div class="course-detail__section-inner"><p class="eyebrow">Possible career applications</p><h2>Where These Skills Can Be Used</h2><ul class="course-detail__career-list">${list(course.careers, "")}</ul><p class="course-detail__career-note">Career paths depend on your interests, practice and portfolio. This course does not guarantee employment or placement.</p></div></section>
